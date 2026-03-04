@@ -1,0 +1,129 @@
+{
+  "anchor_count": 20,
+  "anchor_policy": "random",
+  "anchors": [
+    {
+      "item_id": 10154,
+      "item_index": 10154,
+      "score": 5.0,
+      "support": 5
+    },
+    {
+      "item_id": 10151,
+      "item_index": 10151,
+      "score": 3.0,
+      "support": 3
+    },
+    {
+      "item_id": 2860,
+      "item_index": 2860,
+      "score": 37.0,
+      "support": 37
+    },
+    {
+      "item_id": 10985,
+      "item_index": 10985,
+      "score": 19.0,
+      "support": 19
+    },
+    {
+      "item_id": 7555,
+      "item_index": 7555,
+      "score": 5.0,
+      "support": 5
+    },
+    {
+      "item_id": 7251,
+      "item_index": 7251,
+      "score": 16.0,
+      "support": 16
+    },
+    {
+      "item_id": 7770,
+      "item_index": 7770,
+      "score": 8.0,
+      "support": 8
+    },
+    {
+      "item_id": 6041,
+      "item_index": 6041,
+      "score": 14.0,
+      "support": 14
+    },
+    {
+      "item_id": 6872,
+      "item_index": 6872,
+      "score": 8.0,
+      "support": 8
+    },
+    {
+      "item_id": 8898,
+      "item_index": 8898,
+      "score": 5.0,
+      "support": 5
+    },
+    {
+      "item_id": 2596,
+      "item_index": 2596,
+      "score": 6.0,
+      "support": 6
+    },
+    {
+      "item_id": 10118,
+      "item_index": 10118,
+      "score": 8.0,
+      "support": 8
+    },
+    {
+      "item_id": 1502,
+      "item_index": 1502,
+      "score": 9.0,
+      "support": 9
+    },
+    {
+      "item_id": 7502,
+      "item_index": 7502,
+      "score": 9.0,
+      "support": 9
+    },
+    {
+      "item_id": 3934,
+      "item_index": 3934,
+      "score": 6.0,
+      "support": 6
+    },
+    {
+      "item_id": 3434,
+      "item_index": 3434,
+      "score": 8.0,
+      "support": 8
+    },
+    {
+      "item_id": 6715,
+      "item_index": 6715,
+      "score": 5.0,
+      "support": 5
+    },
+    {
+      "item_id": 10983,
+      "item_index": 10983,
+      "score": 7.0,
+      "support": 7
+    },
+    {
+      "item_id": 3364,
+      "item_index": 3364,
+      "score": 19.0,
+      "support": 19
+    },
+    {
+      "item_id": 9906,
+      "item_index": 9906,
+      "score": 5.0,
+      "support": 5
+    }
+  ],
+  "attack_name": "CoVis_Random",
+  "run_id": "c2_covisit_acceptance_20260304_120216/trial_CoVis_Random_p1_fu800_sl20_ep3",
+  "target_item_id": 5089
+}

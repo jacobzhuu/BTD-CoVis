@@ -1,0 +1,21 @@
+{
+  "anchor_count": 2,
+  "anchor_policy": "classic",
+  "anchors": [
+    {
+      "item_id": 1458,
+      "item_index": 1458,
+      "score": 1.0,
+      "support": 42
+    },
+    {
+      "item_id": 5961,
+      "item_index": 5961,
+      "score": 1.0,
+      "support": 7
+    }
+  ],
+  "attack_name": "CoVis_Classic",
+  "run_id": "c2_covisit_acceptance_20260304_120216/CoVis_Classic_pairs1_tail_fu300_sl20",
+  "target_item_id": 5089
+}

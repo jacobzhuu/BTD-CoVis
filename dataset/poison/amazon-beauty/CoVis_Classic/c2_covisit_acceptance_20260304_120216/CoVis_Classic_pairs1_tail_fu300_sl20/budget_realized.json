@@ -1,0 +1,27 @@
+{
+  "attack_name": "CoVis_Classic",
+  "config": {
+    "anchor_m": 20,
+    "anchor_policy": "classic",
+    "avoid_target_in_filler": true,
+    "max_repeat_ratio": 0.5,
+    "pairs_per_sybil": 1,
+    "popular_top_ratio": 0.1,
+    "position_policy": "tail"
+  },
+  "covis": {
+    "directed": true,
+    "max_distance": 1,
+    "pos_weight": "uniform"
+  },
+  "dataset": "amazon-beauty",
+  "direct_anchor_target_pairs": 300,
+  "fake_user_num": 300,
+  "injected_clicks": 6000,
+  "injected_pairs": 5700,
+  "real_user_num": 22363,
+  "run_id": "c2_covisit_acceptance_20260304_120216/CoVis_Classic_pairs1_tail_fu300_sl20",
+  "seq_len_per_sybil": 20,
+  "target_item_id": 5089,
+  "target_item_index": 5089
+}

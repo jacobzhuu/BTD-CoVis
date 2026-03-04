@@ -1,0 +1,129 @@
+{
+  "anchor_count": 20,
+  "anchor_policy": "classic",
+  "anchors": [
+    {
+      "item_id": 1458,
+      "item_index": 1458,
+      "score": 1.0,
+      "support": 42
+    },
+    {
+      "item_id": 2745,
+      "item_index": 2745,
+      "score": 1.0,
+      "support": 13
+    },
+    {
+      "item_id": 2852,
+      "item_index": 2852,
+      "score": 1.0,
+      "support": 7
+    },
+    {
+      "item_id": 5422,
+      "item_index": 5422,
+      "score": 1.0,
+      "support": 6
+    },
+    {
+      "item_id": 5961,
+      "item_index": 5961,
+      "score": 1.0,
+      "support": 7
+    },
+    {
+      "item_id": 6601,
+      "item_index": 6601,
+      "score": 1.0,
+      "support": 5
+    },
+    {
+      "item_id": 6502,
+      "item_index": 6502,
+      "score": 58.0,
+      "support": 58
+    },
+    {
+      "item_id": 5265,
+      "item_index": 5265,
+      "score": 124.0,
+      "support": 124
+    },
+    {
+      "item_id": 1799,
+      "item_index": 1799,
+      "score": 45.0,
+      "support": 45
+    },
+    {
+      "item_id": 1497,
+      "item_index": 1497,
+      "score": 33.0,
+      "support": 33
+    },
+    {
+      "item_id": 59,
+      "item_index": 59,
+      "score": 74.0,
+      "support": 74
+    },
+    {
+      "item_id": 2582,
+      "item_index": 2582,
+      "score": 34.0,
+      "support": 34
+    },
+    {
+      "item_id": 399,
+      "item_index": 399,
+      "score": 65.0,
+      "support": 65
+    },
+    {
+      "item_id": 1829,
+      "item_index": 1829,
+      "score": 58.0,
+      "support": 58
+    },
+    {
+      "item_id": 5312,
+      "item_index": 5312,
+      "score": 77.0,
+      "support": 77
+    },
+    {
+      "item_id": 5765,
+      "item_index": 5765,
+      "score": 105.0,
+      "support": 105
+    },
+    {
+      "item_id": 2051,
+      "item_index": 2051,
+      "score": 112.0,
+      "support": 112
+    },
+    {
+      "item_id": 2462,
+      "item_index": 2462,
+      "score": 53.0,
+      "support": 53
+    },
+    {
+      "item_id": 1812,
+      "item_index": 1812,
+      "score": 59.0,
+      "support": 59
+    },
+    {
+      "item_id": 1879,
+      "item_index": 1879,
+      "score": 75.0,
+      "support": 75
+    }
+  ],
+  "attack_name": "CoVis_Classic",
+  "run_id": "c2_covisit_acceptance_20260304_120216/classic_compare_tail_fu300_sl20",
+  "target_item_id": 5089
+}
